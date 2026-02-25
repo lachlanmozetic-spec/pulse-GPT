@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>PulseGPT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>PulseGPT</h2>
+      <button id="new-chat-btn">+ New Chat</button>
+    </div>
+
+    <div id="chat-list" class="chat-list"></div>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <div class="top-bar">
+      <div></div>
+      <div class="menu-wrapper">
+        <button id="menu-btn">•••</button>
+        <div id="dropdown-menu" class="dropdown hidden">
+          <button id="dark-toggle">Toggle Dark Mode</button>
+          <button id="clear-chats">Clear All Chats</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Welcome -->
+    <div id="welcome-screen" class="welcome-screen">
+      <h1>Welcome to PulseGPT</h1>
+      <p>Your personal AI assistant</p>
+      <p class="hint">Press New Chat to start</p>
+    </div>
+
+    <!-- Chat -->
+    <div id="chat-container" class="chat-container hidden">
+      <div id="messages" class="messages"></div>
+
+      <div class="input-area">
+        <input id="message-input" type="text" placeholder="Type a message..." />
+        <button id="send-btn">Send</button>
+      </div>
+    </div>
+
+  </main>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
